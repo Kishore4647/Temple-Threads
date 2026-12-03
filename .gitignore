@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+.venv/
+venv/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+*.log
+.env
